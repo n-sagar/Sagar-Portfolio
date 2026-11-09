@@ -4,7 +4,7 @@
 
 // ----- CONFIG: tune the feel here -----
 const CONFIG = {
-  RESUME_URL: 'https://framerusercontent.com/assets/1LJu2AyCiR7ZIugwcFPzFXUevKU.pdf',
+  RESUME_URL: 'https://framerusercontent.com/assets/Osq0xYmIV1PAvlqP0lrsc69OpE.pdf',
   gravity: 0.3,      // lower = floatier, more time to react
   lift: -6.6,        // flap strength: higher magnitude = snappier jump
   maxFall: 8,        // terminal velocity so the bee never drops too fast
