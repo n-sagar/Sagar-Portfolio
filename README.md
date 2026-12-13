@@ -2,13 +2,11 @@
 
 Welcome to my Design & Frontend Lab! This space serves as an interactive playground where I experiment with custom web components, frontend mechanics, micro-interactions, and mini-games.
 
-Take a look around, explore the builds, and feel free to reach out if you have any feedback or ideas. I'm always looking to refine my work and build better user experiences!
+Take a look around, explore the builds, and reach out with any feedback or ideas. I'm always looking to refine my work and build better user experiences!
 
 ## Site Architecture
 
 ```mermaid
-flowchart TD
-    ```mermaid
 flowchart TD
   visitor(("Visitor"))
   resume["Resume PDF"]
@@ -60,5 +58,4 @@ flowchart TD
   class game_page,game_styles,game_engine amber
   class legacy muted
   class visitor,resume indigo
-```
 ```
