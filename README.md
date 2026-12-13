@@ -40,6 +40,7 @@ flowchart TD
 
   visitor -.->|"archives"| legacy
 
+%% Pages
   click lab_page "[https://github.com/n-sagar/sagar-portfolio/blob/main/index.html](https://github.com/n-sagar/sagar-portfolio/blob/main/index.html)"
   click lab_styles "[https://github.com/n-sagar/sagar-portfolio/blob/main/lab.css](https://github.com/n-sagar/sagar-portfolio/blob/main/lab.css)"
   click lab_script "[https://github.com/n-sagar/sagar-portfolio/blob/main/lab.js](https://github.com/n-sagar/sagar-portfolio/blob/main/lab.js)"
@@ -47,12 +48,14 @@ flowchart TD
   click game_engine "[https://github.com/n-sagar/sagar-portfolio/blob/main/experiments/bee-flyer/game.js](https://github.com/n-sagar/sagar-portfolio/blob/main/experiments/bee-flyer/game.js)"
   click legacy "[https://github.com/n-sagar/sagar-portfolio/tree/main/portfolio-v1](https://github.com/n-sagar/sagar-portfolio/tree/main/portfolio-v1)"
 
-  classDef activeGroup fill:#f8fafc,stroke:#64748b,stroke-width:1.5px,color:#0f172a
-  classDef blue fill:#dbeafe,stroke:#2563eb,stroke-width:2px,color:#172554
-  classDef amber fill:#fef3c7,stroke:#d97706,stroke-width:2px,color:#78350f
-  classDef muted fill:#f1f5f9,stroke:#94a3b8,stroke-dasharray:4 4,color:#475569
-  classDef indigo fill:#e0e7ff,stroke:#4f46e5,stroke-width:2px,color:#312e81
+%% Colors
+  classDef activeGroup fill:#1e293b,stroke:#64748b,stroke-width:1.5px,color:#f8fafc
+  classDef blue fill:#0f2942,stroke:#38bdf8,stroke-width:2px,color:#e0f2fe
+  classDef amber fill:#3b2106,stroke:#fbbf24,stroke-width:2px,color:#fef3c7
+  classDef muted fill:#1e293b,stroke:#64748b,stroke-dasharray:4 4,color:#cbd5e1
+  classDef indigo fill:#1e1b4b,stroke:#818cf8,stroke-width:2px,color:#e0e7ff
 
+%% Content
   class active activeGroup
   class lab_page,lab_styles,lab_script blue
   class game_page,game_styles,game_engine amber
