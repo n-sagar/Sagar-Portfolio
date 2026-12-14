@@ -9,7 +9,7 @@ Take a look around, explore the builds, and reach out with any feedback or ideas
 <!-- Site Architecture diagram generated via GitDiagram and customized for dark-mode contrast -->
 
 ```mermaid
-%%{init: {'theme': 'base', 'themeVariables': { 'edgeLabelBackground': '#0f172a', 'tertiaryTextColor': '#f8fafc', 'lineColor': '#94a3b8', 'clusterBkg': '#1e293b', 'clusterBorder': '#475569' }}}%%
+%%{init: {'theme': 'base', 'themeVariables': { 'primaryTextColor': '#f8fafc', 'edgeLabelBackground': '#334155', 'lineColor': '#94a3b8', 'clusterBkg': '#1e293b', 'clusterBorder': '#475569' }}}%%
 
 flowchart TD
   visitor(("Visitor"))
