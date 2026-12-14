@@ -171,3 +171,132 @@ body {
   max-width: 1100px;
   margin: 0 auto;
 }
+
+/* This is for the Site structure component, located as a dropdown */
+.details-section {
+  max-width: 1100px;
+  margin: 4rem auto;
+  padding: 0 1.5rem;
+}
+
+.lab-details {
+  background: #0f172a;
+  border: 1px solid #334155;
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.lab-details-summary {
+  list-style: none;
+  cursor: pointer;
+  padding: 1.25rem 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  user-select: none;
+  transition: background-color 0.2s ease;
+}
+
+.lab-details-summary::-webkit-details-marker {
+  display: none;
+}
+
+.lab-details-summary:hover {
+  background: #1e293b;
+}
+
+.summary-title {
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: #f8fafc;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.summary-title::before {
+  content: "▸";
+  font-size: 0.95rem;
+  color: #38bdf8;
+  transition: transform 0.2s ease;
+}
+
+.lab-details[open] .summary-title::before {
+  transform: rotate(90deg);
+}
+
+.summary-hint {
+  font-size: 0.9rem;
+  color: #94a3b8;
+}
+
+.lab-details-content {
+  padding: 1.5rem;
+  border-top: 1px solid #334155;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.details-block h3 {
+  margin: 0 0 0.4rem;
+  color: #f8fafc;
+  font-size: 1.05rem;
+}
+
+.details-block p {
+  margin: 0 0 1rem;
+  color: #cbd5e1;
+  font-size: 0.95rem;
+}
+
+.architecture-frame {
+  background: #0b1120;
+  border: 1px solid #1e293b;
+  border-radius: 10px;
+  padding: 1.25rem;
+  overflow-x: auto;
+  display: flex;
+  justify-content: center;
+}
+
+.architecture-frame pre.mermaid {
+  background: transparent;
+  border: none;
+  margin: 0;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.architecture-frame svg {
+  max-width: 100%;
+  height: auto;
+  min-width: 680px;
+}
+
+.details-meta ul {
+  margin: 0;
+  padding-left: 1.25rem;
+  color: #cbd5e1;
+  line-height: 1.7;
+}
+
+.details-meta a {
+  color: #38bdf8;
+  text-decoration: none;
+}
+
+.details-meta a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+  .lab-details-summary {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.25rem;
+  }
+}
+/* END of Site structure */
