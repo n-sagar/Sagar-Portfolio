@@ -33,9 +33,12 @@
       </p>
     </div>
   </section>
+  
 
+  <!-- Your Lab intro & experiment cards (Bee Flyer, Water + Sleep Tracker, etc.) -->
+  <main>
+  <section class="content-w">
   <!-- Main Experiment Grid -->
-  <main class="lab-container">
     <div class="filter-bar">
       <h2>Experiments & Toys</h2>
       <!-- Future category filter buttons can sit here -->
@@ -67,11 +70,12 @@
       </article>
 
     </div>
-  </main>
 
-  <!-- This is for the Site structure content -->
-  <section id="site-details" class="details-section">
-  <details class="lab-details" id="lab-details-accordion">
+  </section>
+
+  <!-- Collapsible Details component goes here, still inside <main> -->
+  <section id="site-details" class="details-section content-w">
+    <details class="lab-details" id="lab-details-accordion">
     <summary class="lab-details-summary">
       <span class="summary-title">Details</span>
       <span class="summary-hint">Site architecture, tech stack &amp; build notes</span>
@@ -157,14 +161,17 @@ flowchart TD
     </div>
   </details>
 </section>
-   <!-- END of Site structure content --> 
-    <!-- For The Javascript -->
-  <script type ="module" src="./lab.js"></script>
-  
+  <!-- END OF Site Structure -->
+</main>
+  <!-- END OF Main Container -->
+    
+<!-- For The Javascript -->
+<script type="module" src="./lab.js"></script>
+
   <!--FOOTER-->
-  <footer class="lab-footer">
-    <p>© 2026 Sagar Nayee. Designed & Coded with intention.</p>
-  </footer>
+<footer>
+  <p>© 2026 Sagar Nayee. Designed &amp; Coded with intention.</p>
+</footer>
   
 </body>
 </html>
