@@ -9,7 +9,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
-  
+  <!-- For The Javascript -->
+  <script type ="module" src="./lab.js"></script>
+  <!-- For The CSS -->
   <link rel="stylesheet" href="lab.css" />
 </head>
 <body>
@@ -73,6 +75,95 @@
     <p>© 2026 Sagar Nayee. Designed & Coded with intention.</p>
   </footer>
 
-  <script src="lab.js"></script>
+  <!-- This is for the Site structure content -->
+  <section id="site-details" class="details-section">
+  <details class="lab-details" id="lab-details-accordion">
+    <summary class="lab-details-summary">
+      <span class="summary-title">Details</span>
+      <span class="summary-hint">Site architecture, tech stack &amp; build notes</span>
+    </summary>
+
+    <div class="lab-details-content">
+      <!-- Subsection 1: Site Architecture Map -->
+      <div class="details-block">
+        <h3>Site Architecture</h3>
+        <p>How visitors navigate active sandbox builds, experiments, and archived work.</p>
+
+        <div class="architecture-frame">
+          <pre class="mermaid" id="architecture-diagram">
+%%{init: {'theme': 'base', 'themeVariables': { 'primaryTextColor': '#f8fafc', 'clusterTitleColor': '#ffffff', 'edgeLabelBackground': '#334155', 'lineColor': '#94a3b8', 'clusterBkg': '#1e293b', 'clusterBorder': '#475569' }}}%%
+flowchart TD
+  visitor(("Visitor"))
+  resume["Resume PDF"]
+
+  subgraph active["Active &amp; Featured Builds"]
+    direction TB
+
+    subgraph lab["Design Lab — Active Sandbox"]
+      lab_page["Lab Landing Page<br/>[index.html]"]
+      lab_styles["Lab Styling<br/>[lab.css]"]
+      lab_script["Lab Script<br/>[lab.js]"]
+    end
+
+    subgraph game["Bee Flyer — Interactive Experiment"]
+      game_page["Game Page<br/>[index.html]"]
+      game_styles["Game Styling<br/>[style.css]"]
+      game_engine["Game Engine<br/>[game.js]"]
+    end
+  end
+
+  legacy["Legacy Portfolio<br/>[portfolio-v1/ archive]"]
+
+  visitor -->|"explores"| lab_page
+  lab_page -.->|"uses"| lab_styles
+  lab_page -.->|"loads"| lab_script
+
+  visitor -->|"plays"| game_page
+  game_page -.->|"uses"| game_styles
+  game_page -.->|"runs"| game_engine
+  game_engine -->|"game over link"| resume
+
+  visitor -.->|"archives"| legacy
+
+  click lab_page "https://github.com/n-sagar/sagar-portfolio/blob/main/index.html"
+  click lab_styles "https://github.com/n-sagar/sagar-portfolio/blob/main/lab.css"
+  click lab_script "https://github.com/n-sagar/sagar-portfolio/blob/main/lab.js"
+  click game_page "https://github.com/n-sagar/sagar-portfolio/blob/main/experiments/bee-flyer/index.html"
+  click game_engine "https://github.com/n-sagar/sagar-portfolio/blob/main/experiments/bee-flyer/game.js"
+  click legacy "https://github.com/n-sagar/sagar-portfolio/tree/main/portfolio-v1"
+
+  style active fill:#162032,stroke:#64748b,stroke-width:1.5px,color:#ffffff
+  style lab fill:#0d2238,stroke:#38bdf8,stroke-width:1.5px,color:#e0f2fe
+  style game fill:#2e1a05,stroke:#fbbf24,stroke-width:1.5px,color:#fef3c7
+
+  classDef activeGroup fill:#1e293b,stroke:#64748b,stroke-width:1.5px,color:#f8fafc
+  classDef blue fill:#0f2942,stroke:#38bdf8,stroke-width:2px,color:#e0f2fe,rx:10px,ry:10px
+  classDef amber fill:#3b2106,stroke:#fbbf24,stroke-width:2px,color:#fef3c7,rx:10px,ry:10px
+  classDef muted fill:#1e293b,stroke:#64748b,stroke-dasharray:4 4,color:#cbd5e1,rx:10px,ry:10px
+  classDef indigo fill:#1e1b4b,stroke:#818cf8,stroke-width:2px,color:#e0e7ff,rx:10px,ry:10px
+
+  class active activeGroup
+  class lab_page,lab_styles,lab_script blue
+  class game_page,game_styles,game_engine amber
+  class legacy muted
+  class visitor,resume indigo
+          </pre>
+        </div>
+      </div>
+
+      <!-- Subsection 2: Placeholder for Future Site Info -->
+      <div class="details-block details-meta">
+        <h3>Build Notes</h3>
+        <ul>
+          <li><strong>Stack:</strong> Vanilla HTML5, CSS3, JavaScript, and HTML5 Canvas</li>
+          <li><strong>Purpose:</strong> Live testing ground for interactive UI components, micro-interactions, and browser mini-games</li>
+          <li><strong>Source:</strong> <a href="https://github.com/n-sagar/sagar-portfolio" target="_blank" rel="noopener noreferrer">github.com/n-sagar/sagar-portfolio</a></li>
+        </ul>
+      </div>
+    </div>
+  </details>
+</section>
+   <!-- END of Site structure content --> 
+  
 </body>
 </html>
