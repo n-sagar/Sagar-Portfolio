@@ -51,6 +51,11 @@ flowchart TD
   click game_engine "[https://github.com/n-sagar/sagar-portfolio/blob/main/experiments/bee-flyer/game.js](https://github.com/n-sagar/sagar-portfolio/blob/main/experiments/bee-flyer/game.js)"
   click legacy "[https://github.com/n-sagar/sagar-portfolio/tree/main/portfolio-v1](https://github.com/n-sagar/sagar-portfolio/tree/main/portfolio-v1)"
 
+%%Colors styles for big box content%%
+  style active fill:#162032,stroke:#64748b,stroke-width:1.5px,color:#ffffff
+  style lab fill:#0d2238,stroke:#38bdf8,stroke-width:1.5px,color:#e0f2fe
+  style game fill:#2e1a05,stroke:#fbbf24,stroke-width:1.5px,color:#fef3c7
+
   classDef activeGroup fill:#1e293b,stroke:#64748b,stroke-width:1.5px,color:#f8fafc
   classDef blue fill:#0f2942,stroke:#38bdf8,stroke-width:2px,color:#e0f2fe,rx:10px,ry:10px
   classDef amber fill:#3b2106,stroke:#fbbf24,stroke-width:2px,color:#fef3c7,rx:10px,ry:10px
