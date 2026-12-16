@@ -101,7 +101,7 @@ footer {
 
 .filter-bar {
   margin-bottom: 2rem;
-  padding-bottom: 1rem;
+  padding: 2rem;
   border-bottom: 1px solid var(--surface-border);
 }
 
